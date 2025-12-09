@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['barrier']
+
+roboflow:
+  workspace: asl-2bipv
+  project: just-barrier
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/asl-2bipv/just-barrier/dataset/3
